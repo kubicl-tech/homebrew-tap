@@ -1,6 +1,6 @@
 cask "glintshot" do
-  version "0.9.0"
-  sha256 "019ab08550a3faa908f0bda459ab9b8dfba6f5157fc66a11c7c97dc6dfd44ea3"
+  version "0.10.0"
+  sha256 "712cd4fed966a26b9775609392a6be34ff8be0639a45f6a30ac68d36371680c0"
 
   url "https://glintshot.app/downloads/#{version}/Glintshot_#{version}_universal.dmg"
   name "Glintshot"
